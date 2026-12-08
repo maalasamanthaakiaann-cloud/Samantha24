@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+header, footer {
+background: #CDB4DB;
+color: #39234D;
+text-align: center;
+padding:15px;
+}
+
+.container {
+flex: 1;
+display: flex;
+height: 100%;
+}
+
+nav.sidebar {
+width: 150px;
+background: #76519A;
+padding: 20px;
+box-shadow: 20px 0 5px rgba(0,0,0,0.1);
+}
+
+nav.sidebar ul {
+list-style: none;
+padding: 0;
+margin: 0;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+height: 100%;
+}
+
+nav.sidebar li {
+margin: 0;
+}
+
+nav.sidebar a {
+text-decoration: none;
+color: #F3EAF8;
+font-weight: bold;
+cursor: pointer;
+}
+
+ul {
+list-style-type: none;
+margin: 0;
+padding: 0;
+overflow: hidden;
+background-color: #493267;
+}
+
+li {
+float: left;
+}
+
+li a, .dropbtn {
+display: inline-block;
+color: #F3EAF8;
+text-align: center;
+padding: 14px 16px;
+text-decoration: none;
+}
+
+li a:hover, .dropdown:hover .dropbtn {
+background-color: #B695D0;
+}
+
+.dropdown-content {
+display: none;
+position: absolute;
+background-color: #E4D5EF;
+min-width: 160px;
+z-index: 1;
+}
+
+.dropdown-content a {
+color: #39234D;
+padding: 12px 16px;
+text-decoration: none;
+display: block;
+text-align: left;
+}
+
+.dropdown-content a:hover {
+background-color: #B695D0;
+}
+
+.dropdown:hover .dropdown-content {
+display: block;
+}
+
+main#content {
+flex: 1;
+padding: 20px;
+background: #F3EAF8;
+overflow-y: auto;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h2>SDIHS</h2>
+<h3>Sto.Domingo Integrated Highschool</h3>
+<p>Brgy.Santo Domingo, Integrated Highschool</p>
+
+</header>
+
+<ul>
+
+<li><a href="Individual-Website-1.html">Home</a></li>
+
+<li><a href="#">Term 1</a></li>
+
+<li class="dropdown">
+
+<a href="javascript:void(0)" class="dropbtn">Term 2</a>
+
+<div class="dropdown-content">
+
+<a href="Act-1-WorkingWithElements-1.html">Working With Elements</a>
+
+<a href="Act-2-WorkingWithAttributes.html">Working With Attributes</a>
+
+<a href="Act-3-WorkingWithImages-1.html">Working With Images</a>
+
+<a href="Act-4-Borders.html">Borders</a>
+
+<a href="Act-5-Links.html">Links</a>
+
+<a href="Act-6-Buttons.html">Buttons</a>
+
+<a href="Act-7-List.html">List</a>
+
+<a href="Act-8-Table-Schedule.html">Table</a>
+
+<a href="Act-9-Alignment.html">Alignment</a>
+
+<a href="Act-11-Animation-2.html">Animation</a>
+
+<a href="Kalakalan.html">Kalakalan</a>
+
+<a href="Performance-1.html">Performance Task 1</a>
+
+</div>
+</li>
+
+<li><a href="Comingsoon.html">Term 3</a></li>
+
+<li><a href="About.html">About</a></li>
+
+</ul>
+
+<div class="container">
+
+<nav class="sidebar">
+
+<ul>
+
+<li><a onclick="loadContent('mission')">Mission</a></li>
+
+<li><a onclick="loadContent('vision')">Vision</a></li>
+
+<li><a onclick="loadContent('corevalues')">Core Values</a></li>
+
+<li><a onclick="loadContent('philosophy')">Philosophy</a></li>
+
+</ul>
+
+</nav>
+
+<main id="content">
+
+<h2>Term 3!</h2>
+<p>Coming Soon</p>
+<p>10-Halcon</p>
+
+</main>
+
+</div>
+
+<footer>
+
+<p>&copy; Batang Santo Likas na mabait at aktibo! Samantha Akia Ann Maala -10-Halcon</p>
+
+</footer>
+
+<script>
+
+function loadContent(section) {
+
+const content = document.getElementById('content');
+
+if (section === 'mission') {
+
+content.innerHTML =
+`<h2>Mission</h2>
+<p>To protect and promote the
+right of
+every Filipino to quality,
+equitable,
+culture-based, and complete basic
+education where
+Students learn in a
+child-friendly,
+gender sensitive, safe and
+motivating environment
+Teachers facilitate learning and
+constantly nurture every learner
+Administrators and staff, as
+stewards of the institution,
+ensure an enabling and supportive
+environment for effective learning
+to happen
+Family, community and other
+stake holders are actively engaged
+and share responsibility for
+developing lifelong learners</p>`;
+
+}
+
+else if (section === 'vision') {
+
+content.innerHTML =
+`<h2>Vision</h2>
+<p>We dream of Filipinos
+who passionately love their
+country
+and whose competencies and
+values
+enable them to realize their full
+potential
+and contribute meaningfully to
+building the nation.</p>
+<p>As a learner-centered public
+institution,
+the Department of Education
+continuously improves itself
+to better serve its stakeholders.</p>`;
+
+}
+
+else if (section === 'corevalues') {
+
+content.innerHTML =
+`<h2>Core Values</h2>
+<p>Maka-Diyos</p>
+<p>Maka-tao</p>
+<p>Makakalikasan</p>
+<p>Makabansa</p>`;
+
+}
+
+else if (section === 'philosophy') {
+
+content.innerHTML =
+`<h2>Philosophy</h2>
+<p>The Department of Education protects and promotes the right of every Filipino to quality education and helps learners develop their full potential.</p>`;
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
